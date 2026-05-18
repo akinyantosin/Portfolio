@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oluwatosin Akinyan — Marketing Specialist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#16242b;
+    --navy:#1f4e5f;
+    --navy-deep:#173b48;
+    --teal:#2e7d8c;
+    --cream:#f6f3ec;
+    --paper:#fbfaf6;
+    --line:#dcd6c8;
+    --grey:#5c5a52;
+    --gold:#b3893f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Outfit',sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--navy);color:var(--cream);}
+  a{color:inherit;}
+
+  .wrap{max-width:1000px;margin:0 auto;padding:0 32px;}
+
+  /* ---------- HERO ---------- */
+  header{
+    background:
+      radial-gradient(ellipse at 80% -10%, rgba(46,125,140,.30), transparent 55%),
+      linear-gradient(155deg, var(--navy-deep) 0%, var(--navy) 60%, #245563 100%);
+    color:var(--cream);
+    position:relative;
+    overflow:hidden;
+  }
+  header::after{
+    content:"";position:absolute;inset:0;
+    background-image:radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size:22px 22px;opacity:.6;pointer-events:none;
+  }
+  .hero{padding:80px 0 70px;position:relative;z-index:2;}
+  .eyebrow{
+    font-size:.74rem;letter-spacing:.32em;text-transform:uppercase;
+    color:#a9d4d8;font-weight:500;margin-bottom:20px;
+  }
+  .hero h1{
+    font-family:'Fraunces',serif;
+    font-weight:500;
+    font-size:clamp(2.6rem,6vw,4.4rem);
+    line-height:1.05;
+    letter-spacing:-.01em;
+  }
+  .hero h1 .light{color:#bcdde0;font-style:italic;font-weight:400;}
+  .hero .role{
+    margin-top:18px;font-size:clamp(1rem,2vw,1.22rem);
+    font-weight:300;color:#dceff0;max-width:600px;
+  }
+  .hero-meta{
+    margin-top:32px;display:flex;flex-wrap:wrap;gap:10px 26px;
+    font-size:.92rem;color:#cbe4e6;
+  }
+  .hero-meta span{display:flex;align-items:center;gap:8px;}
+  .hero-meta .dot{width:5px;height:5px;border-radius:50%;background:var(--gold);}
+  .cta-row{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px;}
+  .btn{
+    display:inline-block;padding:13px 26px;border-radius:2px;
+    font-size:.86rem;letter-spacing:.06em;text-transform:uppercase;
+    font-weight:500;text-decoration:none;transition:.25s;
+  }
+  .btn-solid{background:var(--cream);color:var(--navy-deep);}
+  .btn-solid:hover{background:#fff;transform:translateY(-2px);}
+  .btn-ghost{border:1px solid rgba(255,255,255,.4);color:var(--cream);}
+  .btn-ghost:hover{border-color:var(--cream);background:rgba(255,255,255,.07);}
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding:70px 0;}
+  .sec-label{
+    font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;
+    color:var(--teal);font-weight:600;margin-bottom:14px;
+    display:flex;align-items:center;gap:14px;
+  }
+  .sec-label::before{content:"";width:34px;height:2px;background:var(--gold);}
+  .sec-title{
+    font-family:'Fraunces',serif;font-weight:500;
+    font-size:clamp(1.7rem,3.4vw,2.5rem);
+    color:var(--ink);line-height:1.15;margin-bottom:8px;
+  }
+  .sec-intro{color:var(--grey);max-width:640px;font-weight:300;font-size:1.04rem;}
+
+  /* ---------- ABOUT ---------- */
+  .about{background:var(--cream);}
+  .about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:54px;margin-top:34px;}
+  .about-grid p{margin-bottom:18px;color:#37413f;font-weight:300;font-size:1.06rem;}
+  .about-grid p strong{font-weight:600;color:var(--ink);}
+  .stat-card{
+    background:var(--paper);border:1px solid var(--line);
+    padding:30px;border-radius:3px;align-self:start;
+  }
+  .stat{padding:16px 0;border-bottom:1px solid var(--line);}
+  .stat:last-child{border-bottom:none;padding-bottom:0;}
+  .stat:first-child{padding-top:0;}
+  .stat .num{
+    font-family:'Fraunces',serif;font-size:2.1rem;font-weight:600;
+    color:var(--navy);line-height:1;
+  }
+  .stat .lbl{font-size:.86rem;color:var(--grey);margin-top:6px;}
+
+  /* ---------- EXPERTISE ---------- */
+  .skill-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px;
+  }
+  .skill-card{
+    border:1px solid var(--line);border-radius:3px;padding:26px 24px;
+    background:var(--paper);transition:.25s;position:relative;overflow:hidden;
+  }
+  .skill-card::before{
+    content:"";position:absolute;top:0;left:0;width:3px;height:0;
+    background:var(--teal);transition:.3s;
+  }
+  .skill-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px -18px rgba(31,78,95,.4);}
+  .skill-card:hover::before{height:100%;}
+  .skill-card h3{
+    font-family:'Fraunces',serif;font-weight:600;font-size:1.16rem;
+    color:var(--navy-deep);margin-bottom:8px;
+  }
+  .skill-card p{font-size:.93rem;color:var(--grey);font-weight:300;}
+
+  /* ---------- EXPERIENCE TIMELINE ---------- */
+  .exp{background:var(--cream);}
+  .timeline{margin-top:38px;position:relative;}
+  .timeline::before{
+    content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;
+    background:var(--line);
+  }
+  .tl-item{position:relative;padding:0 0 36px 42px;}
+  .tl-item:last-child{padding-bottom:0;}
+  .tl-item::before{
+    content:"";position:absolute;left:0;top:5px;width:16px;height:16px;
+    border-radius:50%;background:var(--cream);border:3px solid var(--teal);
+  }
+  .tl-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline;}
+  .tl-role{font-family:'Fraunces',serif;font-weight:600;font-size:1.24rem;color:var(--ink);}
+  .tl-date{font-size:.84rem;color:var(--grey);letter-spacing:.04em;}
+  .tl-co{color:var(--teal);font-weight:500;font-size:.97rem;margin:3px 0 12px;}
+  .tl-item ul{list-style:none;}
+  .tl-item li{
+    font-size:.96rem;color:#3d433f;font-weight:300;margin-bottom:8px;
+    padding-left:18px;position:relative;
+  }
+  .tl-item li::before{
+    content:"";position:absolute;left:0;top:9px;width:6px;height:6px;
+    background:var(--gold);border-radius:50%;
+  }
+  .tl-item li strong{font-weight:600;color:var(--ink);}
+
+  /* ---------- TOOLS + EDU ---------- */
+  .dual-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;margin-top:36px;}
+  .dual-grid h3{
+    font-family:'Fraunces',serif;font-size:1.3rem;font-weight:600;
+    color:var(--navy-deep);margin-bottom:18px;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:9px;}
+  .chip{
+    background:var(--cream);border:1px solid var(--line);
+    padding:7px 14px;border-radius:2px;font-size:.86rem;color:#3d433f;
+  }
+  .edu-item{padding:13px 0;border-bottom:1px solid var(--line);}
+  .edu-item:last-child{border-bottom:none;}
+  .edu-item .deg{font-weight:500;color:var(--ink);font-size:.99rem;}
+  .edu-item .meta{font-size:.86rem;color:var(--grey);}
+
+  /* ---------- CONTACT ---------- */
+  .contact{
+    background:linear-gradient(155deg,var(--navy-deep),var(--navy));
+    color:var(--cream);text-align:center;
+  }
+  .contact .sec-label{justify-content:center;color:#a9d4d8;}
+  .contact .sec-label::before{display:none;}
+  .contact h2{
+    font-family:'Fraunces',serif;font-weight:500;
+    font-size:clamp(1.9rem,4vw,2.9rem);margin-bottom:14px;
+  }
+  .contact p{color:#cbe4e6;font-weight:300;max-width:520px;margin:0 auto 30px;}
+  .contact-links{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;}
+
+  footer{
+    background:var(--navy-deep);color:#8fb3b8;text-align:center;
+    padding:26px 0;font-size:.82rem;letter-spacing:.04em;
+  }
+
+  /* reveal anim */
+  .reveal{opacity:0;transform:translateY(24px);transition:.7s cubic-bezier(.2,.7,.2,1);}
+  .reveal.in{opacity:1;transform:none;}
+
+  @media(max-width:760px){
+    .about-grid,.skill-grid,.dual-grid{grid-template-columns:1fr;gap:26px;}
+    .hero{padding:60px 0 52px;}
+    section{padding:52px 0;}
+    .wrap{padding:0 22px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<header>
+  <div class="wrap hero">
+    <div class="eyebrow">Marketing &amp; Communications Profile</div>
+    <h1>Oluwatosin<br>Martha <span class="light">Akinyan</span></h1>
+    <p class="role">Marketing Specialist focused on CRM &amp; email campaigns, sharp copywriting,
+      and turning a firm&rsquo;s expertise into content that drives growth.</p>
+    <div class="hero-meta">
+      <span><span class="dot"></span>Toronto, ON</span>
+      <span><span class="dot"></span>akinyantosin@gmail.com</span>
+      <span><span class="dot"></span>+1 (437) 607-5291</span>
+      <span><span class="dot"></span>linkedin.com/in/oluwatosinakinyan</span>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-solid" href="#experience">View Experience</a>
+      <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section class="about">
+  <div class="wrap">
+    <div class="sec-label reveal">Profile</div>
+    <h2 class="sec-title reveal">Passionate work,<br>meaningful results.</h2>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>I&rsquo;m a <strong>results-oriented, digitally driven marketing professional</strong>
+          with 8+ years creating compelling marketing collateral, managing CRM and
+          marketing-automation activities, and executing email and digital campaigns that
+          support business development and growth.</p>
+        <p>My background spans <strong>professional-services and regulated environments</strong> &mdash;
+          from a wealth-management firm to a global pharmaceutical company &mdash; where
+          I&rsquo;ve owned newsletters, e-blast campaigns, and segmented distribution lists, and used
+          campaign data to continuously sharpen performance.</p>
+        <p>I&rsquo;m a <strong>strong copywriter and editor</strong> who thrives on translating
+          complex, cross-functional input into clear, persuasive writing &mdash; whether that&rsquo;s a
+          thought-leadership article, an internal announcement, or content that helps win new
+          business.</p>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat"><div class="num">8+</div><div class="lbl">Years in marketing &amp; communications</div></div>
+        <div class="stat"><div class="num">100%</div><div class="lbl">Adoption on enterprise CRM rollout</div></div>
+        <div class="stat"><div class="num">50%+</div><div class="lbl">Lift in audience engagement</div></div>
+        <div class="stat"><div class="num">5M+</div><div class="lbl">Campaign impressions delivered</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERTISE ================= -->
+<section>
+  <div class="wrap">
+    <div class="sec-label reveal">What I Do</div>
+    <h2 class="sec-title reveal">Areas of expertise</h2>
+    <p class="sec-intro reveal">The core capabilities I bring to a marketing team &mdash; built
+      across campaign execution, content, and data.</p>
+    <div class="skill-grid">
+      <div class="skill-card reveal"><h3>CRM &amp; Automation</h3><p>Managing CRM activity, e-blast
+        campaigns, and marketing-automation workflows across external channels.</p></div>
+      <div class="skill-card reveal"><h3>Copywriting &amp; Editing</h3><p>Newsletters, social copy,
+        thought-leadership content, and internal communications &mdash; with rigorous editorial review.</p></div>
+      <div class="skill-card reveal"><h3>Proposal &amp; RFP Content</h3><p>Synthesizing
+        cross-functional input into clear, persuasive written content against deadline.</p></div>
+      <div class="skill-card reveal"><h3>Email &amp; Digital Campaigns</h3><p>Building tailored
+        distribution lists, segmenting audiences, and executing targeted campaigns.</p></div>
+      <div class="skill-card reveal"><h3>Data &amp; Performance</h3><p>Analyzing campaign metrics
+        and web analytics to continuously improve reach, engagement, and results.</p></div>
+      <div class="skill-card reveal"><h3>Events &amp; Brand Consistency</h3><p>Supporting internal
+        events onsite and coordinating sponsorship requests with a consistent brand experience.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section class="exp" id="experience">
+  <div class="wrap">
+    <div class="sec-label reveal">Experience</div>
+    <h2 class="sec-title reveal">Work history</h2>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-head">
+          <span class="tl-role">Communications Manager</span>
+          <span class="tl-date">Oct 2022 &ndash; Oct 2024</span>
+        </div>
+        <div class="tl-co">Tengen Family Office &mdash; Wealth Management (Professional Services)</div>
+        <ul>
+          <li><strong>CRM, email &amp; automated campaigns</strong> — built and executed external
+            communications across automated channels, managing newsletters, e-blast campaigns, and
+            tailored distribution lists.</li>
+          <li><strong>Copywriting &amp; editorial review</strong> — authored and edited newsletters,
+            executive content, and internal communications to ensure clear, consistent copy.</li>
+          <li><strong>Web content management</strong> — managed the corporate website and intranet
+            and led a full redesign that lifted user satisfaction 20%.</li>
+          <li><strong>Campaign data analysis</strong> — tracked email and digital metrics, using data
+            to refine content, segmentation, and channel performance.</li>
+          <li><strong>Events &amp; sponsorship</strong> — coordinated internal events onsite and
+            supported sponsorship and community-investment activities.</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-head">
+          <span class="tl-role">Communications Specialist</span>
+          <span class="tl-date">May 2018 &ndash; Sept 2022</span>
+        </div>
+        <div class="tl-co">GSK &mdash; Pharmaceuticals</div>
+        <ul>
+          <li><strong>Email &amp; digital campaign execution</strong> — led strategy and execution
+            across email and digital channels, lifting engagement scores by 50%+.</li>
+          <li><strong>CRM platform rollout</strong> — built and executed the national communications
+            plan for a Sales CRM platform rollout, driving 100% adoption.</li>
+          <li><strong>Copywriting &amp; content</strong> — wrote and edited newsletters, blogs, and
+            executive content; maintained editorial calendars and channel governance.</li>
+          <li><strong>Cross-functional partnership</strong> — collaborated with business leaders, HR,
+            and global teams to gather input and deliver aligned, accurate messaging.</li>
+          <li><strong>Events &amp; campaigns</strong> — coordinated communications for national
+            conferences, exceeding engagement targets by 60% over five years.</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-head">
+          <span class="tl-role">Co-founder &amp; Marketing / Communications Lead</span>
+          <span class="tl-date">Jan 2017 &ndash; Present</span>
+        </div>
+        <div class="tl-co">Minslayers &mdash; Media Platform (part-time, concurrent with corporate roles)</div>
+        <ul>
+          <li><strong>Content creation &amp; copywriting</strong> — create marketing collateral,
+            social media copy, and editorial content; grew the brand organically to 10,000+ followers.</li>
+          <li><strong>Email &amp; audience segmentation</strong> — build distribution lists and run
+            email campaigns; designed an integrated campaign that generated 5M+ impressions.</li>
+          <li><strong>Partnerships &amp; data analysis</strong> — secured a high-profile author
+            partnership; track campaign KPIs to optimize content and reach.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TOOLS + EDUCATION ================= -->
+<section>
+  <div class="wrap">
+    <div class="sec-label reveal">Toolkit</div>
+    <h2 class="sec-title reveal">Tools &amp; education</h2>
+    <div class="dual-grid">
+      <div class="reveal">
+        <h3>Tools &amp; Platforms</h3>
+        <div class="chips">
+          <span class="chip">Microsoft Office (Word, PowerPoint, Excel)</span>
+          <span class="chip">CRM &amp; marketing automation</span>
+          <span class="chip">Mailchimp</span>
+          <span class="chip">Google Analytics</span>
+          <span class="chip">SharePoint Online</span>
+          <span class="chip">Web CMS</span>
+          <span class="chip">Meta Business Suite</span>
+          <span class="chip">Canva &amp; Adobe Creative Suite</span>
+          <span class="chip">Monday.com</span>
+          <span class="chip">Quick to learn new platforms</span>
+        </div>
+      </div>
+      <div class="reveal">
+        <h3>Education &amp; Certifications</h3>
+        <div class="edu-item">
+          <div class="deg">Bachelor of Pharmacy</div>
+          <div class="meta">University of Lagos, Nigeria &middot; 2009&ndash;2014</div>
+        </div>
+        <div class="edu-item">
+          <div class="deg">Google Digital Marketing &amp; E-Commerce Specialization</div>
+          <div class="meta">Google &middot; 2024</div>
+        </div>
+        <div class="edu-item">
+          <div class="deg">Growth Marketing</div>
+          <div class="meta">Grow Class, Canada &middot; 2024</div>
+        </div>
+        <div class="edu-item">
+          <div class="deg">Foundations of Digital Marketing &amp; E-Commerce</div>
+          <div class="meta">2023</div>
+        </div>
+        <div class="edu-item">
+          <div class="deg">Integrated Marketing Communications</div>
+          <div class="meta">IE Business School &middot; 2022</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-label reveal">Get in Touch</div>
+    <h2 class="reveal">Let&rsquo;s create meaningful results.</h2>
+    <p class="reveal">Open to Marketing Specialist opportunities in Toronto. I&rsquo;d welcome the
+      chance to talk about how I can support your marketing and business-development goals.</p>
+    <div class="contact-links reveal">
+      <a class="btn btn-solid" href="mailto:akinyantosin@gmail.com">Email Me</a>
+      <a class="btn btn-ghost" href="https://linkedin.com/in/oluwatosinakinyan" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Oluwatosin Martha Akinyan &middot; Marketing &amp; Communications Profile
+</footer>
+
+<script>
+  const obs = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target);} });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach((el,i)=>{
+    el.style.transitionDelay=(i%4*0.07)+'s';
+    obs.observe(el);
+  });
+</script>
+</body>
+</html>
